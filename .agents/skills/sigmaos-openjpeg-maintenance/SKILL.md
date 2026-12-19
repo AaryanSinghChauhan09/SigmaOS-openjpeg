@@ -1,6 +1,6 @@
 ---
 name: sigmaos-openjpeg-maintenance
-description: Maintain SigmaOS-openjpeg (system): SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-openjpeg (system): SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-openjpeg Maintenance & Parity Skill
