@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-openjpeg2 Component Wiki
+# SigmaOS-openjpeg Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-openjpeg2 provides SigmaOS SigmaOS-openjpeg2 component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-openjpeg2 Abstraction
-- Fail-Fast on SigmaOS-openjpeg2 Initialization Errors
-- Deterministic SigmaOS-openjpeg2 Setup
-- Clear Abstraction Over SigmaOS-openjpeg2 APIs
-- Composition over Inheritance for SigmaOS-openjpeg2 extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-openjpeg2 follows a SigmaOS-openjpeg2 pattern:
-- **SigmaOS-openjpeg2 Core**: Provides SigmaOS-openjpeg2 support, SigmaOS-openjpeg2 management, and SigmaOS-openjpeg2 tracking
-- **Management**: Supports SigmaOS-openjpeg2 management, SigmaOS-openjpeg2 configuration, and SigmaOS-openjpeg2 lifecycle
-- **Tracking**: Supports SigmaOS-openjpeg2 status, SigmaOS-openjpeg2 tracking, and SigmaOS-openjpeg2 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-openjpeg2 configurations or unsupported SigmaOS-openjpeg2 types
+- **Provides:** app-manager:openjpeg
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-openjpeg2 by given configuration
--  - Register a SigmaOS-openjpeg2 by given name
--  - Get SigmaOS-openjpeg2 status and SigmaOS-openjpeg2 availability
--  - Track SigmaOS-openjpeg2 management and SigmaOS-openjpeg2 tracking
-- Error types for SigmaOS-openjpeg2 failure scenarios or unsupported SigmaOS-openjpeg2 types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-openjpeg2 configuration
-2. **Act**: Execute the code under test (SigmaOS-openjpeg2 init, SigmaOS-openjpeg2 management)
-3. **Assert**: Verify the expected SigmaOS-openjpeg2 results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-openjpeg-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-openjpeg2 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-openjpeg2 failure scenarios
-- Unit tests provided for SigmaOS-openjpeg2 management and configuration
-- Integration tests for full SigmaOS-openjpeg2 system with actual SigmaOS-openjpeg2 integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-openjpeg2 types
-- Expand SigmaOS-openjpeg2 capabilities (SigmaOS-openjpeg2 features, SigmaOS-openjpeg2 configurations, SigmaOS-openjpeg2 tracking)
-- Add lifecycle features (SigmaOS-openjpeg2 tracking, SigmaOS-openjpeg2 lifecycle, SigmaOS-openjpeg2 propagation)
-- Create integration tests with actual SigmaOS-openjpeg2 systems and SigmaOS-openjpeg2 integration
-- Implement SigmaOS-openjpeg2 persistence and SigmaOS-openjpeg2 state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
