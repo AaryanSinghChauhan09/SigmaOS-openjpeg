@@ -4,7 +4,7 @@ SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment
 
 ## Overview
 
-`SigmaOS-openjpeg` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-openjpeg` — SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
