@@ -3,7 +3,7 @@ name = "sigmaos-openjpeg"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-openjpeg"
+description = "SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers."
 [[bin]]
 name = "sigmaos-openjpeg"
 path = "src/main.rs"
