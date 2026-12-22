@@ -4,7 +4,7 @@ SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment
 
 ## Component contract
 
-- **Provides:** app-manager:openjpeg
+- **Provides:** `app-manager:openjpeg`
 - **Maturity:** Implemented
 - **Language:** shell
 
