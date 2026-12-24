@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-openjpeg
-- **Description:** SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers.
+- **Description:** Integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers.
 - **Implementation:** 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix stale build instructions and generated docs (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
