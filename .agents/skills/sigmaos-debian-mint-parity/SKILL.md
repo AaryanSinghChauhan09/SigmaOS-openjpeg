@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-openjpeg (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-openjpeg (system, Shell).
 ---
 
 # SigmaOS-openjpeg — Debian & Linux Mint Parity Skill
